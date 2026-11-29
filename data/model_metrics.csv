@@ -1,10 +1,10 @@
 horizon,model,r2,mae,rmse
-24,RandomForest,0.7243,13.73,20.98
-24,Ridge Regression,0.2931,25.12,33.6
-24,XGBoost,0.7367,14.3,20.5
-48,RandomForest,0.7023,14.81,22.25
-48,Ridge Regression,0.2267,27.71,35.86
-48,XGBoost,0.6954,15.91,22.51
-72,RandomForest,0.7101,14.53,22.25
-72,Ridge Regression,0.2224,27.73,36.44
-72,XGBoost,0.7193,15.36,21.9
+24,RandomForest,0.7152,14.36,22.35
+24,Ridge Regression,0.2695,26.42,35.8
+24,XGBoost,0.736,14.72,21.52
+48,RandomForest,0.6975,15.46,23.27
+48,Ridge Regression,0.2397,28.14,36.89
+48,XGBoost,0.6959,16.75,23.33
+72,RandomForest,0.6945,15.11,23.76
+72,Ridge Regression,0.2061,28.5,38.3
+72,XGBoost,0.6971,16.36,23.66
